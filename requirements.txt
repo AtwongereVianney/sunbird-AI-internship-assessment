@@ -1,3 +1,8 @@
 pytest
 requests
 python-dotenv
+gradio
+fastapi
+uvicorn
+python-multipart
+
